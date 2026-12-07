@@ -1,0 +1,7 @@
+.git
+grasp_env
+.venv
+__pycache__
+*.pyc
+*.tar
+*.zip
